@@ -52,7 +52,7 @@ namespace OCRPaperScanning
             {
                 var rect = Cv2.BoundingRect(contour);
                 // Filter by size: Only keep rectangles that look like an answer box
-                if (rect.Width > 50 && rect.Height > 5)
+                if (rect.Width > 50 && rect.Height > 20)
                 {
                     Cv2.Rectangle(OutputImage, rect, Scalar.Red, 2);
                     boxRects.Add(rect);
